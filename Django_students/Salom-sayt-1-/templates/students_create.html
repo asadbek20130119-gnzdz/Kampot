@@ -1,0 +1,12 @@
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Student ismi</label>
+    <input type="text" name="name" placeholder="Ism kiriting" required>
+
+    <label>Student yoshi</label>
+    <input type="number" name="age" placeholder="Yosh kiriting" required>
+
+    <button type="submit">Studentni saqlash</button>
+</form>
